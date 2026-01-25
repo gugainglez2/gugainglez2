@@ -20,7 +20,7 @@
 | Categoria | Tecnologias |
 | --- | --- |
 | **Linguagens** | Python (Foco atual), JavaScript (ES6+), C#, VB Script |
-| **Frontend** | HTML5, CSS3, SASS, BEM Architecture, AOS.js |
+| **Frontend** | HTML5, CSS3, Bootstrap SASS, BEM Architecture |
 | **Backend** | ASP Classic, C# .NET, Integração de APIs |
 | **Banco de Dados** | Oracle, MySQL, Modelagem MER |
 | **Ferramentas** | Git, Gulp, Grunt, VS Code |
@@ -28,9 +28,8 @@
 ---
 
 ### 🥊 Projeto em Destaque: Street Fighter 6 CPT Page
-Este projeto (que você pode ver nos meus repositórios) foi um laboratório para testar limites de **SASS** e **UX**.
-- **Desafio:** Harmonização de cores saturadas (Caso M. Bison).
-- **Solução:** Implementação de sliders com `scroll-snap` e máscaras CSS para uma experiência nativa de alta performance.
+Este projeto (que você pode ver nos meu [![repositório](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/gugainglez2/capcom_cup_12) ) foi um laboratório para testar limites de **SASS** e **UX**.
+[![Capcom Cup 12]](https://linkedin.com/in/gustavo-inglez) 
 
 ---
 
