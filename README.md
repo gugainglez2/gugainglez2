@@ -28,9 +28,9 @@
 ---
 
 ### 🥊 Projeto em Destaque: Street Fighter 6 CPT Page
-[![repositório](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/gugainglez2/capcom_cup_12) Este projeto (que você pode ver nos meu repositório) foi um laboratório para testar limites de **SASS** e **UX**.
-
-Página do projeto - [Capcom Cup 12](https://capcom-cup-12.vercel.app) 
+Este projeto (que você pode ver nos meu repositório) foi um laboratório para testar limites de **SASS** e **UX**.
+[![repositório](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/gugainglez2/capcom_cup_12)
+[![Site Vivo](https://img.shields.io/badge/Acessar_Projeto-Online-green?style=for-the-badge&logo=googlechrome&logoColor=white)](https://capcom-cup-12.vercel.app)
 
 ---
 
